@@ -91,3 +91,130 @@
     mark {
       background-color: yellow;
     }
+
+/* ===== 景點卡片排版 ===== */
+
+.spot-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin: 25px 0;
+}
+
+.spot-card {
+  background: #fff;
+  border: 1px solid #eae8e1;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform .25s, box-shadow .25s;
+  min-width: 0;
+}
+
+.spot-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+}
+
+.spot-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  display: block;
+}
+
+.spot-info {
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.spot-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.spot-meta > span:first-child {
+  color: #829393;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.spot-tag {
+  background: #edf2ee;
+  color: #728b7e;
+  border-radius: 20px;
+  padding: 5px 11px;
+  font-size: 11px;
+}
+
+.spot-info h3 {
+  color: #485e5d;
+  font-size: 17px;
+  line-height: 1.5;
+  margin: 3px 0;
+}
+
+.spot-info p {
+  color: #929591;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 0;
+}
+
+.spot-note {
+  background: #f6f4ee;
+  border-radius: 8px;
+  padding: 10px !important;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.spot-info a {
+  color: #78958b;
+  text-decoration: none;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.spot-info a:hover {
+  text-decoration: underline;
+}
+
+/* 每日標題 */
+.day-heading {
+  padding: 15px 0;
+  border-bottom: 1px solid #e9e7df;
+  margin-bottom: 20px;
+}
+
+.day-section {
+  background: #fdfcf9;
+  border-radius: 20px;
+  padding: 30px;
+  margin-bottom: 40px;
+}
+
+/* 手機版 */
+@media (max-width: 800px) {
+  .spot-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 520px) {
+  .spot-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .spot-card img {
+    height: 220px;
+  }
+
+  .day-section {
+    padding: 18px;
+  }
+}

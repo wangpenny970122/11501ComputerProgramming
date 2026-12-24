@@ -101,6 +101,9 @@ def test():
 
     return "Success"
 
+@app.route('/27busan')
+def busan():
+    return render_template('27busan.html')
 
 if __name__ == "__main__":
     app.run(

@@ -1,0 +1,333 @@
+{% extends "base.html" %}
+
+{% block extra_css %}
+<link rel="stylesheet"
+      href="{{ url_for('static', filename='busan.css') }}">
+{% endblock %}
+
+{% block content %}
+
+<div class="busan-page">
+
+    <header class="busan-hero">
+        <p class="hero-label">TRAVEL DIARY · 2027</p>
+        <h1>BUSAN</h1>
+        <p class="hero-subtitle">釜山五天四夜旅行</p>
+        <p class="hero-date">2027.01.18 — 2027.01.22</p>
+    </header>
+
+    <section class="busan-intro">
+        <h2>Our Trip ✈</h2>
+        <p>五天四夜的釜山之旅，收藏沿海風景、美食、購物與旅行回憶。</p>
+    </section>
+
+    <!-- DAY 1 -->
+    <section class="day-section">
+        <div class="day-heading">
+            <span>DAY 01</span>
+            <h2>抵達釜山・廣安里</h2>
+            <p>01.18 MON</p>
+        </div>
+
+        <div class="spot-grid">
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/spa-land.jpg') }}" alt="SPA LAND">
+                <div class="spot-info">
+                    <span class="spot-time">08:30</span>
+                    <span class="spot-tag">SPA</span>
+                    <h3>SPA LAND Centum City</h3>
+                    <p>抵達釜山後先來放鬆，開啟旅行的第一站。</p>
+                    <a href="https://naver.me/5Q372Aqt" target="_blank">查看地圖 ↗</a>
+                </div>
+            </article>
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/pork-soup.jpg') }}" alt="豬肉湯飯">
+                <div class="spot-info">
+                    <span class="spot-time">午餐</span>
+                    <span class="spot-tag">FOOD</span>
+                    <h3>水邊最高豬肉湯飯</h3>
+                    <p>安排一頓熱騰騰的釜山特色美食。</p>
+                    <a href="https://naver.me/FTXwcV8c" target="_blank">查看地圖 ↗</a>
+                </div>
+            </article>
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/shinsegae.jpg') }}" alt="新世界百貨">
+                <div class="spot-info">
+                    <span class="spot-time">下午</span>
+                    <span class="spot-tag">SHOPPING</span>
+                    <h3>Shinsegae Centum City</h3>
+                    <p>B2 行李寄放，記得帶護照辦理會員。</p>
+                </div>
+            </article>
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/gwangalli.jpg') }}" alt="廣安里">
+                <div class="spot-info">
+                    <span class="spot-time">傍晚</span>
+                    <span class="spot-tag">VIEW</span>
+                    <h3>廣安里海水浴場</h3>
+                    <p>欣賞海景，安排整理頭髮與入住行程。</p>
+                </div>
+            </article>
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/83haechi.jpg') }}" alt="83Haechi">
+                <div class="spot-info">
+                    <span class="spot-time">晚餐</span>
+                    <span class="spot-tag">DINNER</span>
+                    <h3>83Haechi Gwangalli</h3>
+                    <p>在廣安里享用第一天的晚餐。</p>
+                    <a href="https://naver.me/F9N4V8To" target="_blank">查看地圖 ↗</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- DAY 2 -->
+    <section class="day-section">
+        <div class="day-heading">
+            <span>DAY 02</span>
+            <h2>海雲台・海岸列車</h2>
+            <p>01.19 TUE</p>
+        </div>
+
+        <div class="spot-grid">
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/miffy.jpg') }}" alt="Miffy Store">
+                <div class="spot-info">
+                    <span class="spot-time">10:00</span>
+                    <span class="spot-tag">SHOPPING</span>
+                    <h3>Miffy Store Busan</h3>
+                    <p>逛逛可愛的 Miffy 周邊商品。</p>
+                    <a href="https://naver.me/GUT03jqW" target="_blank">查看地圖 ↗</a>
+                </div>
+            </article>
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/sanrio.jpg') }}" alt="Sanrio Lovers Club">
+                <div class="spot-info">
+                    <span class="spot-time">10:00</span>
+                    <span class="spot-tag">SHOPPING</span>
+                    <h3>Sanrio Lovers Club</h3>
+                    <p>海雲台店，安排可愛角色周邊巡禮。</p>
+                    <a href="https://naver.me/5K6wIFhd" target="_blank">查看地圖 ↗</a>
+                </div>
+            </article>
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/mipo.jpg') }}" alt="尾浦">
+                <div class="spot-info">
+                    <span class="spot-time">下午</span>
+                    <span class="spot-tag">PHOTO</span>
+                    <h3>尾浦車站拍照點</h3>
+                    <p>搭乘天空膠囊列車前先拍照留念。</p>
+                </div>
+            </article>
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/capsule-train.jpg') }}" alt="天空膠囊列車">
+                <div class="spot-info">
+                    <span class="spot-time">14:30</span>
+                    <span class="spot-tag">TICKET BOOKED</span>
+                    <h3>天空膠囊列車</h3>
+                    <p>尾浦 Mipo → 青沙浦 Cheongsapo，已購票。</p>
+                    <a href="https://naver.me/FafyrnAe" target="_blank">查看地圖 ↗</a>
+                </div>
+            </article>
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/coastal-train.jpg') }}" alt="海岸列車">
+                <div class="spot-info">
+                    <span class="spot-time">下午</span>
+                    <span class="spot-tag">BUSAN PASS</span>
+                    <h3>海岸列車</h3>
+                    <p>從松亭站搭乘海岸列車。</p>
+                    <a href="https://naver.me/GEXhttm0" target="_blank">查看地圖 ↗</a>
+                </div>
+            </article>
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/haeundae.jpg') }}" alt="海雲台">
+                <div class="spot-info">
+                    <span class="spot-time">傍晚</span>
+                    <span class="spot-tag">WALK</span>
+                    <h3>海雲台商圈・海雲台市場</h3>
+                    <p>逛 Daiso、海雲台市場與海雲台海水浴場。</p>
+                    <a href="https://naver.me/F1rtcHRf" target="_blank">Daiso 地圖 ↗</a>
+                </div>
+            </article>
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/tiger-icecream.jpg') }}" alt="Tiger 冰淇淋麻糬">
+                <div class="spot-info">
+                    <span class="spot-time">途中</span>
+                    <span class="spot-tag">DESSERT</span>
+                    <h3>Tiger 冰淇淋麻糬</h3>
+                    <p>旅行中的甜點時間。</p>
+                    <a href="https://naver.me/GeURWn5w" target="_blank">查看地圖 ↗</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- DAY 3 -->
+    <section class="day-section">
+        <div class="day-heading">
+            <span>DAY 03</span>
+            <h2>東釜山・山景夜色</h2>
+            <p>01.20 WED</p>
+        </div>
+
+        <div class="spot-grid">
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/luge.jpg') }}" alt="Skyline Luge">
+                <div class="spot-info">
+                    <span class="spot-time">上午</span>
+                    <span class="spot-tag">ACTIVITY</span>
+                    <h3>Skyline Luge</h3>
+                    <p>體驗斜坡滑車活動。</p>
+                    <a href="https://naver.me/IDFUcLWo" target="_blank">查看地圖 ↗</a>
+                </div>
+            </article>
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/yonggungsa.jpg') }}" alt="海東龍宮寺">
+                <div class="spot-info">
+                    <span class="spot-time">中午</span>
+                    <span class="spot-tag">CULTURE</span>
+                    <h3>海東龍宮寺</h3>
+                    <p>欣賞坐落於海岸旁的寺廟風景。</p>
+                    <a href="https://naver.me/58NdWaSm" target="_blank">查看地圖 ↗</a>
+                </div>
+            </article>
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/lotte-outlet.jpg') }}" alt="樂天 Outlet">
+                <div class="spot-info">
+                    <span class="spot-time">下午</span>
+                    <span class="spot-tag">SHOPPING</span>
+                    <h3>樂天 Outlet</h3>
+                    <p>安排購物與休息時間。</p>
+                    <a href="https://naver.me/GwpMkOIT" target="_blank">查看地圖 ↗</a>
+                </div>
+            </article>
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/seomyeon.jpg') }}" alt="西面">
+                <div class="spot-info">
+                    <span class="spot-time">傍晚</span>
+                    <span class="spot-tag">CITY</span>
+                    <h3>西面商圈</h3>
+                    <p>逛街、吃飯，感受釜山市區氣氛。</p>
+                </div>
+            </article>
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/hwangnyeongsan.jpg') }}" alt="荒嶺山夜景">
+                <div class="spot-info">
+                    <span class="spot-time">晚上</span>
+                    <span class="spot-tag">NIGHT VIEW</span>
+                    <h3>荒嶺山觀景台</h3>
+                    <p>欣賞釜山夜景。</p>
+                    <a href="https://naver.me/Fbq9QkVy" target="_blank">查看地圖 ↗</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- DAY 4 -->
+    <section class="day-section">
+        <div class="day-heading">
+            <span>DAY 04</span>
+            <h2>甘川洞・南浦洞</h2>
+            <p>01.21 THU</p>
+        </div>
+
+        <div class="spot-grid">
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/gamcheon.jpg') }}" alt="甘川洞文化村">
+                <div class="spot-info">
+                    <span class="spot-time">上午</span>
+                    <span class="spot-tag">PHOTO</span>
+                    <h3>甘川洞文化村</h3>
+                    <p>走訪彩色房屋與特色街道。</p>
+                    <a href="https://naver.me/Gxk14DQ9" target="_blank">查看地圖 ↗</a>
+                </div>
+            </article>
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/songdo.jpg') }}" alt="松島海上纜車">
+                <div class="spot-info">
+                    <span class="spot-time">下午</span>
+                    <span class="spot-tag">BUSAN PASS</span>
+                    <h3>松島海上纜車</h3>
+                    <p>使用釜山 Pass，從高處欣賞海岸景色。</p>
+                </div>
+            </article>
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/nampo.jpg') }}" alt="南浦洞">
+                <div class="spot-info">
+                    <span class="spot-time">傍晚</span>
+                    <span class="spot-tag">SHOPPING</span>
+                    <h3>南浦洞</h3>
+                    <p>逛街與探索市區美食。</p>
+                </div>
+            </article>
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/olive-young.jpg') }}" alt="Olive Young">
+                <div class="spot-info">
+                    <span class="spot-time">途中</span>
+                    <span class="spot-tag">BEAUTY</span>
+                    <h3>Olive Young Nampo Town</h3>
+                    <p>安排美妝與日用品採購。</p>
+                    <a href="https://naver.me/x8tpgm68" target="_blank">查看地圖 ↗</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- DAY 5 -->
+    <section class="day-section">
+        <div class="day-heading">
+            <span>DAY 05</span>
+            <h2>最後一站・旅行回憶</h2>
+            <p>01.22 FRI</p>
+        </div>
+
+        <div class="spot-grid">
+
+            <article class="spot-card">
+                <img src="{{ url_for('static', filename='images/baekyang-school.jpg') }}" alt="白楊國小">
+                <div class="spot-info">
+                    <span class="spot-time">上午</span>
+                    <span class="spot-tag">LAST STOP</span>
+                    <h3>白楊國小 백양초등학교</h3>
+                    <p>前往田柾國的小學，為這趟旅程留下紀念。</p>
+                    <a href="https://naver.me/Fc6hFyA1" target="_blank">查看地圖 ↗</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <footer class="busan-footer">
+        <p>BUSAN, SOUTH KOREA</p>
+        <h2>See you again ♡</h2>
+        <p>2027.01.18 — 2027.01.22</p>
+    </footer>
+
+</div>
+
+{% endblock %}

@@ -1,10 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Flask MVP</title>
+
+    <!-- 所有分頁共用的 CSS -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <!-- 各分頁自己的 CSS -->
+    {% block extra_css %}{% endblock %}
+</head>
+
+<body>
+
     <nav>
         <a href="{{ url_for('home') }}">首頁</a>
         <a href="{{ url_for('evan') }}">Evan</a>
         <a href="{{ url_for('html_tags') }}">HTML 展示</a>
         <a href="{{ url_for('todo') }}">Todo List</a>
+        <a href="{{ url_for('busan') }}">Busan Travel</a>
     </nav>
 
-    <hr>
+    <main>
+        {% block content %}{% endblock %}
+    </main>
 
-    {% block content %}{% endblock %}
+</body>
+</html>
