@@ -1,32 +1,37 @@
+
 <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Flask MVP</title>
+    <title>{% block title %}My Website{% endblock %}</title>
 
-    <!-- 所有分頁共用的 CSS -->
     <link rel="stylesheet"
-          href="{{ url_for('static', filename='style.css') }}">
+          href="{{ url_for('static', filename='index.css') }}">
 
-    <!-- 各分頁自己的 CSS -->
     {% block extra_css %}{% endblock %}
 </head>
 
 <body>
+    <nav class="navbar">
+        <a class="logo" href="{{ url_for('home') }}">MY WEBSITE.</a>
 
-    <nav>
-        <a href="{{ url_for('home') }}">首頁</a>
-        <a href="{{ url_for('evan') }}">Evan</a>
-        <a href="{{ url_for('html_tags') }}">HTML 展示</a>
-        <a href="{{ url_for('todo') }}">Todo List</a>
-        <a href="{{ url_for('busan') }}">Busan Travel</a>
+        <div class="nav-links">
+            <a href="{{ url_for('home') }}">首頁</a>
+            <a href="{{ url_for('evan') }}">Evan</a>
+            <a href="{{ url_for('html_tags') }}">HTML 展示</a>
+            <a href="{{ url_for('todo') }}">Todo List</a>
+            <a href="{{ url_for('busan') }}">Busan Travel</a>
+        </div>
     </nav>
 
     <main>
         {% block content %}{% endblock %}
     </main>
 
+    <footer class="footer">
+        © 2026 My Website. All Rights Reserved.
+    </footer>
 </body>
 </html>

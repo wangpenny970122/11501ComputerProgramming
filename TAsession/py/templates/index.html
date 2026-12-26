@@ -1,21 +1,244 @@
-<!DOCTYPE html>
-    <html lang="en">
-        <head>
-            <meta charset="UTF-8" />
-            <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-            <title>Flask MVP</title>
-            <link rel="stylesheet" href="{{ url_for('static', filename='busan.css') }}">
-        </head>
-    <body>
-        {% extends "base.html" %}
+
+{% extends "base.html" %}
+
+{% block title %}首頁 | My Website{% endblock %}
 
 {% block content %}
 
-<div class="home-page">
-    <h1>Flask MVP Website</h1>
-    <p>這是一個最小可行版本的 Flask 網站。</p>
-</div>
+<section class="hero">
+    <p class="hero-label">WELCOME TO MY WEBSITE</p>
 
-{% endblock %}    
-    </body>
-    </html>
+    <h1>Explore My World.</h1>
+
+    <p>
+        歡迎來到我的個人網站，
+        這裡記錄了我的程式作品、學習歷程與生活。
+    </p>
+
+    <a href="{{ url_for('evan') }}" class="hero-btn">
+        開始探索 →
+    </a>
+</section>
+
+<section class="projects">
+    <h2>Explore My Projects</h2>
+    <p class="section-subtitle">探索我的網站內容</p>
+
+    <div class="project-grid">
+
+        <a href="{{ url_for('evan') }}" class="project-card">
+            <span>01</span>
+            <h3>About Evan</h3>
+        </a>
+
+        <a href="{{ url_for('html_tags') }}" class="project-card">
+            <span>02</span>
+            <h3>HTML Showcase</h3>
+        </a>
+
+        <a href="{{ url_for('todo') }}" class="project-card">
+            <span>03</span>
+            <h3>Todo List</h3>
+        </a>
+
+        <a href="{{ url_for('busan') }}" class="project-card">
+            <span>04</span>
+            <h3>Busan Travel</h3>
+        </a>
+
+    </div>
+</section>
+
+{% endblock %}
+
+/* ===== Modern Website Design ===== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Noto Sans TC", Arial, sans-serif;
+    background: #f5f6fa;
+    color: #252b42;
+    line-height: 1.7;
+}
+
+/* Navbar */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(255,255,255,.95);
+    backdrop-filter: blur(12px);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    box-shadow: 0 3px 20px rgba(0,0,0,.05);
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: 800;
+    color: #5265d9;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #4b5269;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 9px 13px;
+    border-radius: 9px;
+    transition: .25s;
+}
+
+.nav-links a:hover {
+    background: #eef0ff;
+    color: #5367df;
+}
+
+/* Main */
+
+main {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 24px;
+}
+
+/* Hero */
+
+.hero {
+    background: linear-gradient(125deg, #263875, #6479e8);
+    color: white;
+    padding: 90px 55px;
+    border-radius: 25px;
+    margin-bottom: 65px;
+    box-shadow: 0 15px 40px rgba(65,85,180,.2);
+}
+
+.hero-label {
+    letter-spacing: 4px;
+    font-size: 12px;
+    color: #c8d2ff;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 64px);
+    color: white;
+    margin: 15px 0;
+}
+
+.hero p {
+    color: #e0e6ff;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background: white;
+    color: #5367df;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .25s;
+}
+
+.hero-btn:hover {
+    transform: translateY(-3px);
+}
+
+/* Project cards */
+
+.projects h2 {
+    font-size: 30px;
+    margin-bottom: 0;
+}
+
+.section-subtitle {
+    color: #9298aa;
+    margin-bottom: 25px;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.project-card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid #eceef5;
+    text-decoration: none;
+    color: #303750;
+    transition: .3s;
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(50,60,100,.1);
+}
+
+.project-card span {
+    color: #7586e8;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.project-card h3 {
+    font-size: 23px;
+    margin-bottom: 5px;
+}
+
+.project-card p {
+    color: #858b9d;
+}
+
+.project-card b {
+    color: #6478e8;
+    font-size: 14px;
+}
+
+/* Footer */
+
+.footer {
+    text-align: center;
+    padding: 30px;
+    color: #9298aa;
+    font-size: 13px;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .navbar {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nav-links {
+        justify-content: center;
+    }
+
+    .hero {
+        padding: 55px 25px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+}
