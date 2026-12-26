@@ -17,15 +17,9 @@ services:
 
   postgres:
     image: postgres:16
-    container_name: flask-postgres
-
-    ports:
-      - "5433:5432"
-
-    environment:
-      POSTGRES_USER: postgres 
-      POSTGRES_PASSWORD: postgres123
-      POSTGRES_DB: flask_db
+    container_name: flask-postgres 
+    POSTGRES_PASSWORD: postgres123
+    POSTGRES_DB: flask_db
 
     volumes:
       - postgres_data:/var/lib/postgresql/data
